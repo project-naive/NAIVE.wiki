@@ -9,13 +9,13 @@ This project is primarily aimed at
 ## Videos of sample implementations
 (Help is welcome uploading to youtube.)
 
-Simple [2048](https://github.com/gabrielecirulli/2048) implementation  
+- Simple [2048](https://github.com/gabrielecirulli/2048) implementation  
 
-[bilibili](https://www.bilibili.com/video/av46022001/?p=1)  
+    [bilibili](https://www.bilibili.com/video/av46022001/?p=1)  
 
-A rotating dynamically textured cube  
+- A rotating dynamically textured cube  
 
-[bilibili](https://www.bilibili.com/video/av46022001/?p=2)
+    [bilibili](https://www.bilibili.com/video/av46022001/?p=2)
 
 ## License
 
